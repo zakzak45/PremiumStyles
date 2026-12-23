@@ -3,15 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MSA - Modern Solutions & Architecture</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Premium Styles - premium apparel manufacturing, custom garment production and professional imprint decoration for brands, businesses and organizations.">
+    <title>Premium Styles | Custom Apparel Manufacturing &amp; Printing</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
         <div class="container">
-            <div class="nav-brand"><a href="index.html">Premium Styles</a></div>
-            <ul class="nav-menu">
+            <div class="nav-brand"><a href="index.html">Premium <span>Styles</span></a></div>
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="products.html">Services</a></li>
                 <li><a href="why-us.html">About</a></li>
@@ -20,135 +28,137 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h6 class="hero-subtitle">PREMIUM APPAREL MANUFACTURING</h6>
-                <h1>Quality Clothing, Custom Decoration, Expert Craftsmanship</h1>
-                <p>Premium apparel manufacturing and custom imprinting partner for brands, businesses, and organizations that demand excellence</p>
-                <a href="products.html" class="cta-button">Learn More</a>
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="hero-subtitle">PREMIUM APPAREL MANUFACTURING</p>
+                    <h1>Quality Clothing, Custom Decoration, Expert Craftsmanship</h1>
+                    <p>Premium apparel manufacturing and custom imprinting partner for brands, businesses, and organizations that demand excellence.</p>
+                    <a href="products.html" class="cta-button">Learn More</a>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Our Services Section -->
-    <section id="featured" class="featured-products">
-        <div class="container">
-            <h2>Our Decoration Services</h2>
-            <p class="section-intro">Professional decoration techniques for your custom apparel</p>
-            <div class="featured-grid">
-                <div class="featured-item">
-                    <img src="assets/andrea-rondon-PHhmcXoO8xM-unsplash.jpg" alt="Screen Printing">
-                    <h3>Screen Printing</h3>
-                    <p>Durable, expressive prints ideal for bulk orders</p>
-                </div>
-                <div class="featured-item">
-                    <img src="assets/laurenz-heymann-TWbVadTuc8E-unsplash.jpg" alt="Direct Transfer Printing">
-                    <h3>DTF/DTG Printing</h3>
-                    <p>High-detail, vibrant color designs on any garment</p>
-                </div>
-                <div class="featured-item">
-                    <img src="assets/moonstarious-project-KbaSNX-6Vdo-unsplash.jpg" alt="Embroidery">
-                    <h3>Embroidery</h3>
-                    <p>Clean, premium stitching for logos and branding</p>
-                </div>
-                <div class="featured-item">
-                    <img src="assets/robin-worrall-QaYcPAO6SIc-unsplash.jpg" alt="Sublimation">
-                    <h3>Sublimation</h3>
-                    <p>Full-color seamless prints on polyester fabrics</p>
-                </div>
-                <div class="featured-item">
-                    <img src="assets/trac-vu-9iSkVxdpXhE-unsplash.jpg" alt="Heat Press Decoration">
-                    <h3>Heat Press Decoration</h3>
-                    <p>Precise application with excellent durability</p>
+        <!-- Our Services Section -->
+        <section id="featured" class="featured-products">
+            <div class="container">
+                <h2 class="section-heading">Our Decoration Services</h2>
+                <p class="section-intro">Professional decoration techniques for your custom apparel</p>
+                <div class="featured-grid">
+                    <article class="featured-item">
+                        <img src="assets/andrea-rondon-PHhmcXoO8xM-unsplash.jpg" alt="Screen Printing" loading="lazy">
+                        <h3>Screen Printing</h3>
+                        <p>Durable, expressive prints ideal for bulk orders</p>
+                    </article>
+                    <article class="featured-item">
+                        <img src="assets/laurenz-heymann-TWbVadTuc8E-unsplash.jpg" alt="Direct Transfer Printing" loading="lazy">
+                        <h3>DTF/DTG Printing</h3>
+                        <p>High-detail, vibrant color designs on any garment</p>
+                    </article>
+                    <article class="featured-item">
+                        <img src="assets/moonstarious-project-KbaSNX-6Vdo-unsplash.jpg" alt="Embroidery" loading="lazy">
+                        <h3>Embroidery</h3>
+                        <p>Clean, premium stitching for logos and branding</p>
+                    </article>
+                    <article class="featured-item">
+                        <img src="assets/robin-worrall-QaYcPAO6SIc-unsplash.jpg" alt="Sublimation" loading="lazy">
+                        <h3>Sublimation</h3>
+                        <p>Full-color seamless prints on polyester fabrics</p>
+                    </article>
+                    <article class="featured-item">
+                        <img src="assets/trac-vu-9iSkVxdpXhE-unsplash.jpg" alt="Heat Press Decoration" loading="lazy">
+                        <h3>Heat Press Decoration</h3>
+                        <p>Precise application with excellent durability</p>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Partnership Section (Code-driven) -->
-    <section class="concept-section">
-        <div class="container">
-            <div class="concept-header">
-                <h2>Partnership Approach</h2>
-                <p>Structured collaboration designed to deliver consistent, high-quality apparel at scale.</p>
-            </div>
-            <div class="concept-grid">
-                <div class="concept-card">
-                    <h3>Consult & Plan</h3>
-                    <p>We align on your brand goals, timelines, and budget to shape the right production plan.</p>
+        <!-- Partnership Section -->
+        <section class="concept-section">
+            <div class="container">
+                <div class="concept-header">
+                    <h2>Partnership Approach</h2>
+                    <p>Structured collaboration designed to deliver consistent, high-quality apparel at scale.</p>
                 </div>
-                <div class="concept-card">
-                    <h3>Prototype & Approve</h3>
-                    <p>Samples and proofing to validate fit, fabric, decoration, and final presentation.</p>
+                <div class="concept-grid">
+                    <article class="concept-card">
+                        <h3>Consult &amp; Plan</h3>
+                        <p>We align on your brand goals, timelines, and budget to shape the right production plan.</p>
+                    </article>
+                    <article class="concept-card">
+                        <h3>Prototype &amp; Approve</h3>
+                        <p>Samples and proofing to validate fit, fabric, decoration, and final presentation.</p>
+                    </article>
+                    <article class="concept-card">
+                        <h3>Produce &amp; Deliver</h3>
+                        <p>End-to-end manufacturing with strict quality checks and reliable delivery schedules.</p>
+                    </article>
                 </div>
-                <div class="concept-card">
-                    <h3>Produce & Deliver</h3>
-                    <p>End-to-end manufacturing with strict quality checks and reliable delivery schedules.</p>
+                <div class="concept-actions">
+                    <a href="contact.html" class="cta-button">Partner With Us</a>
+                    <a href="products.html" class="design-link">View Services</a>
                 </div>
             </div>
-            <div class="concept-actions">
-                <a href="contact.html" class="cta-button">Partner With Us</a>
-                <a href="products.html" class="design-link">View Services</a>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Industries Section -->
-    <section id="industries" class="industries">
-        <div class="container">
-            <h2>Why Choose Premium Styles?</h2>
-            <div class="industries-grid">
-                <div class="industry-card">
-                    <h3>High-Quality Fabrics</h3>
-                    <p>Premium materials and expert craftsmanship</p>
-                </div>
-                <div class="industry-card">
-                    <h3>Modern Techniques</h3>
-                    <p>Latest production and decoration technology</p>
-                </div>
-                <div class="industry-card">
-                    <h3>Custom Options</h3>
-                    <p>Sizes, colors, and designs tailored to you</p>
-                </div>
-                <div class="industry-card">
-                    <h3>Versatile Solutions</h3>
-                    <p>Uniforms, corporate wear, promotional apparel & more</p>
-                </div>
-                <div class="industry-card">
-                    <h3>Quality Guarantee</h3>
-                    <p>Consistent results with on-time delivery</p>
+        <!-- Why Choose Section -->
+        <section id="industries" class="industries">
+            <div class="container">
+                <h2>Why Choose Premium Styles?</h2>
+                <div class="industries-grid">
+                    <article class="industry-card">
+                        <h3>High-Quality Fabrics</h3>
+                        <p>Premium materials and expert craftsmanship</p>
+                    </article>
+                    <article class="industry-card">
+                        <h3>Modern Techniques</h3>
+                        <p>Latest production and decoration technology</p>
+                    </article>
+                    <article class="industry-card">
+                        <h3>Custom Options</h3>
+                        <p>Sizes, colors, and designs tailored to you</p>
+                    </article>
+                    <article class="industry-card">
+                        <h3>Versatile Solutions</h3>
+                        <p>Uniforms, corporate wear, promotional apparel &amp; more</p>
+                    </article>
+                    <article class="industry-card">
+                        <h3>Quality Guarantee</h3>
+                        <p>Consistent results with on-time delivery</p>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2>About Premium Styles</h2>
-            <p>We are a premium clothing supplier, manufacturer and imprint partner serving organizations that demand quality, reliability, and consistency from order through delivery. Whether you're building a brand, outfitting a team, or launching a custom collection, we deliver apparel that stands out and endures. Driven by craftsmanship and consistency, we specialize in high-quality clothing manufacturing and custom imprinting under one roof.</p>
-            <h3 style="margin-top: 3rem; margin-bottom: 1rem;">Ready to Partner With Us?</h3>
-            <p style="font-size: 1.2rem; margin-bottom: 1.5rem;">Let's create something exceptional together</p>
-            <a href="contact.html" class="cta-button">Get In Touch</a>
-        </div>
-    </section>
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About Premium Styles</h2>
+                <p>We are a premium clothing supplier, manufacturer and imprint partner serving organizations that demand quality, reliability, and consistency from order through delivery. Whether you're building a brand, outfitting a team, or launching a custom collection, we deliver apparel that stands out and endures. Driven by craftsmanship and consistency, we specialize in high-quality clothing manufacturing and custom imprinting under one roof.</p>
+                <h3>Ready to Partner With Us?</h3>
+                <p class="about-cta-lead">Let's create something exceptional together</p>
+                <a href="contact.html" class="cta-button">Get In Touch</a>
+            </div>
+        </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>Ready to Refresh Your Wardrobe?</h2>
-            <p class="contact-intro">Contact us for custom orders, bulk purchases, or inquiries</p>
-            <form class="contact-form" action="mailto:orders@premiumstyles.co.za" method="post" enctype="text/plain">
-                <input type="text" name="name" placeholder="Your Name" required>
-                <input type="email" name="email" placeholder="Your Email" required>
-                <textarea name="message" placeholder="Your Message or Order Details" rows="5" required></textarea>
-                <button type="submit" class="cta-button">Send Inquiry</button>
-            </form>
-            <p style="text-align: center; margin-top: 2rem;"><a href="contact.html" style="color: var(--oxford-blue); text-decoration: underline;">Or visit our contact page for more options</a></p>
-        </div>
-    </section>
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Ready to Refresh Your Wardrobe?</h2>
+                <p class="contact-intro">Contact us for custom orders, bulk purchases, or inquiries</p>
+                <form class="contact-form" action="mailto:orders@premiumstyles.co.za" method="post" enctype="text/plain">
+                    <input type="text" name="name" placeholder="Your Name" aria-label="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" aria-label="Your Email" required>
+                    <textarea name="message" placeholder="Your Message or Order Details" aria-label="Your Message or Order Details" rows="5" required></textarea>
+                    <button type="submit" class="cta-button">Send Inquiry</button>
+                </form>
+                <p class="contact-alt-link"><a href="contact.html">Or visit our contact page for more options</a></p>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -169,17 +179,17 @@
                 </div>
                 <div class="footer-section">
                     <h4>Contact Info</h4>
-                    <p>Email: info@premiumstyles.co.za</p>
-                    <p>Orders: orders@premiumstyles.co.za</p>
-                    <p>Phone: +27 83-356-7287</p>
+                    <p>Email: <a href="mailto:info@premiumstyles.co.za">info@premiumstyles.co.za</a></p>
+                    <p>Orders: <a href="mailto:orders@premiumstyles.co.za">orders@premiumstyles.co.za</a></p>
+                    <p>Phone: <a href="tel:+27833567287">+27 83 356 7287</a></p>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 MSA. All rights reserved.</p>
+                <p>&copy; 2026 Premium Styles. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>

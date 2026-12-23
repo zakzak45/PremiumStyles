@@ -1,0 +1,597 @@
+/* ==========================================================================
+   Components: navbar, buttons, cards, carousel, forms, footer
+   ========================================================================== */
+
+/* ---------- Navigation ---------- */
+.navbar {
+    background-color: var(--oxford-blue);
+    padding: 0.9rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-brand {
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+.nav-brand a {
+    color: var(--champagne-gold);
+    text-decoration: none;
+}
+
+.nav-brand span {
+    color: var(--white);
+    font-weight: 400;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    position: relative;
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.35rem 0;
+    transition: var(--transition);
+}
+
+.nav-menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 2px;
+    background-color: var(--champagne-gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+}
+
+.nav-menu a:hover {
+    color: var(--champagne-gold);
+}
+
+.nav-menu a:hover::after,
+.nav-menu a[aria-current="page"]::after {
+    transform: scaleX(1);
+}
+
+.nav-menu a[aria-current="page"] {
+    color: var(--champagne-gold);
+}
+
+/* Mobile menu toggle */
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 0 10px;
+    background: transparent;
+    border: 1px solid rgba(244, 212, 168, 0.45);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    height: 2px;
+    width: 100%;
+    background-color: var(--champagne-gold);
+    border-radius: 2px;
+    transition: var(--transition);
+}
+
+.navbar.nav-open .nav-toggle span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.navbar.nav-open .nav-toggle span:nth-child(2) {
+    opacity: 0;
+}
+
+.navbar.nav-open .nav-toggle span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+    .nav-toggle {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background-color: var(--oxford-blue);
+        border-top: 1px solid rgba(244, 212, 168, 0.25);
+        padding: 0.5rem 20px 1rem;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+        display: none;
+    }
+
+    .navbar.nav-open .nav-menu {
+        display: flex;
+    }
+
+    .nav-menu a {
+        display: block;
+        padding: 0.85rem 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-menu a::after {
+        display: none;
+    }
+}
+
+/* ---------- Buttons & links ---------- */
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--champagne-gold);
+    color: var(--oxford-blue);
+    padding: 12px 30px;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+    transition: var(--transition);
+    box-shadow: var(--shadow-gold);
+}
+
+.cta-button:hover {
+    background-color: var(--champagne-gold-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-gold);
+}
+
+.design-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.45rem 1rem;
+    border-radius: var(--radius-pill);
+    background-color: var(--oxford-blue);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.design-link:hover {
+    background-color: var(--champagne-gold);
+    color: var(--oxford-blue);
+}
+
+/* ---------- Page header ---------- */
+.page-header {
+    background: linear-gradient(135deg, var(--oxford-blue) 0%, var(--oxford-blue) 65%, var(--champagne-gold) 100%);
+    color: var(--white);
+    padding: 70px 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.75rem;
+    line-height: 1.2;
+}
+
+.page-header p {
+    font-size: 1.1rem;
+    opacity: 0.95;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+/* ---------- Generic card grid patterns ---------- */
+.featured-grid,
+.industries-grid,
+.concept-grid,
+.features-grid,
+.products-showcase,
+.products-grid,
+.industries-detailed-grid {
+    display: grid;
+    gap: 2rem;
+}
+
+/* ---------- Summary cards (top border accent) ---------- */
+.industry-card,
+.product-card,
+.feature-box,
+.concept-card {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: var(--radius-md);
+    border-top: 4px solid var(--champagne-gold);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    text-align: center;
+}
+
+.industry-card:hover,
+.product-card:hover,
+.feature-box:hover,
+.concept-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+    background: linear-gradient(135deg, var(--white) 0%, rgba(244, 212, 168, 0.12) 100%);
+}
+
+.industry-card h3,
+.product-card h3,
+.feature-box h3,
+.concept-card h3 {
+    color: var(--oxford-blue);
+    margin-bottom: 0.75rem;
+    font-size: 1.25rem;
+}
+
+.industry-card p,
+.product-card p,
+.feature-box p,
+.concept-card p {
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+/* ---------- Image cards ---------- */
+.featured-item,
+.product-showcase-card {
+    background-color: var(--light-gray);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.featured-item:hover,
+.product-showcase-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.featured-item img,
+.product-showcase-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.featured-item h3,
+.product-showcase-card h3 {
+    color: var(--oxford-blue);
+    padding: 1.5rem 1.25rem 0.5rem;
+    font-size: 1.25rem;
+}
+
+.featured-item p,
+.product-showcase-card p {
+    color: var(--text-muted);
+    padding: 0 1.25rem 1.5rem;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.product-image-link,
+.product-actions {
+    display: block;
+    padding: 0;
+}
+
+/* ---------- Left-border detail cards ---------- */
+.industry-detail-card,
+.product-detail-card {
+    background-color: var(--light-gray);
+    padding: 2rem;
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--champagne-gold);
+    transition: var(--transition);
+}
+
+.industry-detail-card:hover,
+.product-detail-card:hover {
+    background-color: var(--white);
+    box-shadow: var(--shadow-sm);
+    transform: translateX(5px);
+}
+
+.industry-detail-card h3,
+.product-detail-card h3 {
+    color: var(--oxford-blue);
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.industry-detail-card p,
+.product-detail-card p {
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+/* ---------- Contact form fields (shared) ---------- */
+.contact-form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 2px solid var(--oxford-blue);
+    border-radius: var(--radius-sm);
+    font-size: 1rem;
+    font-family: inherit;
+    transition: var(--transition);
+    background-color: var(--white);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--champagne-gold);
+    box-shadow: 0 0 0 3px rgba(244, 212, 168, 0.2);
+}
+
+.contact-form button {
+    align-self: center;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+/* ---------- Product carousel (slideshow) ---------- */
+.product-carousel {
+    background-color: var(--white);
+    padding: var(--section-pad-y) 0;
+}
+
+.carousel-title {
+    text-align: center;
+    color: var(--oxford-blue);
+    font-size: 2.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.product-carousel .section-intro {
+    margin-bottom: 2.5rem;
+}
+
+.carousel-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.carousel-viewport {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    background-color: var(--light-gray);
+    box-shadow: 0 14px 34px rgba(0, 33, 71, 0.12);
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.55s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform;
+}
+
+.carousel-item {
+    flex: 0 0 100%;
+    margin: 0;
+    min-height: 440px;
+    padding: 2.5rem 2rem 1.75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    background: linear-gradient(160deg, #f7f8fa 0%, #ffffff 70%);
+}
+
+.carousel-item img {
+    width: 100%;
+    max-width: 420px;
+    height: 320px;
+    object-fit: contain;
+    display: block;
+}
+
+.carousel-caption {
+    color: var(--oxford-blue);
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.carousel-btn {
+    border: none;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--oxford-blue);
+    color: var(--white);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition);
+    flex-shrink: 0;
+    box-shadow: 0 6px 16px rgba(0, 33, 71, 0.22);
+}
+
+.carousel-btn svg {
+    width: 22px;
+    height: 22px;
+    stroke: currentColor;
+    stroke-width: 2.5;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.carousel-btn:hover {
+    background-color: var(--champagne-gold);
+    color: var(--oxford-blue);
+    transform: translateY(-2px);
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 1.75rem;
+}
+
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border: none;
+    border-radius: var(--radius-pill);
+    background-color: rgba(0, 33, 71, 0.2);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.carousel-dot:hover {
+    background-color: rgba(0, 33, 71, 0.45);
+}
+
+.carousel-dot.is-active {
+    width: 30px;
+    background-color: var(--oxford-blue);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    background-color: var(--oxford-blue);
+    color: var(--white);
+    padding: 3rem 0 1rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h4 {
+    color: var(--champagne-gold);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.footer-section p {
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    color: var(--white);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-section a:hover {
+    color: var(--champagne-gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(244, 212, 168, 0.3);
+    padding-top: 1.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* ---------- Shared responsive ---------- */
+@media (max-width: 768px) {
+    .page-header {
+        padding: 50px 0;
+    }
+
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .page-header p {
+        font-size: 0.95rem;
+    }
+
+    .featured-item img,
+    .product-showcase-card img {
+        height: 240px;
+    }
+
+    .carousel-wrapper {
+        gap: 0.5rem;
+    }
+
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+    }
+
+    .carousel-btn svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .carousel-item {
+        min-height: 320px;
+        padding: 1.75rem 1.25rem 1.25rem;
+    }
+
+    .carousel-item img {
+        height: 220px;
+    }
+
+    .carousel-title {
+        font-size: 2rem;
+    }
+}

@@ -3,15 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Why Choose Us - MSA</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="About Premium Styles - your trusted partner for premium apparel manufacturing, custom garment production and imprint decoration.">
+    <title>About | Premium Styles</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
         <div class="container">
-            <div class="nav-brand"><a href="index.html">Premium Styles</a></div>
-            <ul class="nav-menu">
+            <div class="nav-brand"><a href="index.html">Premium <span>Styles</span></a></div>
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="products.html">Services</a></li>
                 <li><a href="why-us.html">About</a></li>
@@ -20,113 +28,134 @@
         </div>
     </nav>
 
-    <!-- Why Us Header -->
-    <section class="page-header">
-        <div class="container">
-            <h1>About Premium Styles</h1>
-            <p>Your Trusted Partner for Premium Apparel Manufacturing</p>
-        </div>
-    </section>
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>About Premium Styles</h1>
+                <p>Your Trusted Partner for Premium Apparel Manufacturing</p>
+            </div>
+        </section>
 
-    <!-- Why Us Hero Banner -->
-    <section class="why-banner">
-        <div class="container">
-            <p>No request too big or small, your vision, our execution.</p>
-        </div>
-    </section>
+        <!-- Banner -->
+        <section class="why-banner">
+            <div class="container">
+                <p>No request too big or small, your vision, our execution.</p>
+            </div>
+        </section>
 
-    <!-- Why Us Intro -->
-    <section class="why-intro">
-        <div class="container">
-            <p>
-                If you’re going to be outfitting and decorating, there’s no one who does it like us.
-                With our high-caliber staff, sophisticated infrastructure and accommodating offerings,
-                Premium Styles is the perfect choice for forward-looking individuals or organizations
-                who want to stand out.
-            </p>
-        </div>
-    </section>
+        <!-- Intro -->
+        <section class="why-intro">
+            <div class="container">
+                <p>
+                    If you're going to be outfitting and decorating, there's no one who does it like us.
+                    With our high-caliber staff, sophisticated infrastructure and accommodating offerings,
+                    Premium Styles is the perfect choice for forward-looking individuals or organizations
+                    who want to stand out.
+                </p>
+            </div>
+        </section>
 
-    <!-- Why Us Features -->
-    <section class="why-features">
-        <div class="container">
-            <article class="why-feature">
-                <img src="assets/robin-worrall-QaYcPAO6SIc-unsplash.jpg" alt="Communication">
-                <div class="why-feature-text">
-                    <h3>Communication</h3>
+        <!-- Values -->
+        <section class="why-features" aria-label="What sets us apart">
+            <div class="container">
+                <div class="values-grid">
+                    <article class="value-card">
+                        <span class="value-index" aria-hidden="true">01</span>
+                        <div class="value-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M4 5h16v11H9l-5 4V5z" />
+                                <path d="M8 9h8" />
+                                <path d="M8 12.5h5" />
+                            </svg>
+                        </div>
+                        <h3>Communication</h3>
+                        <p>
+                            Working together to bring your ideas to life. Our team combines your detailed
+                            input with our skill, precision, and passion to deliver apparel and decoration
+                            that meet world standards—every time.
+                        </p>
+                    </article>
+
+                    <article class="value-card">
+                        <span class="value-index" aria-hidden="true">02</span>
+                        <div class="value-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="9" r="5" />
+                                <path d="M9 13.5L7.5 21 12 19l4.5 2L15 13.5" />
+                                <path d="M10 9.2l1.4 1.4L14 8" />
+                            </svg>
+                        </div>
+                        <h3>Standard</h3>
+                        <p>
+                            We provide a wide range of outerwear, combining local craftsmanship with
+                            international standards. From local favorites to globally renowned brands, our
+                            outerwear selection meets every need and exceeds expectations.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured apparel slideshow -->
+        <section class="product-carousel" aria-label="Featured apparel slideshow">
+            <div class="container">
+                <h2 class="carousel-title">Featured Apparel</h2>
+                <p class="section-intro">A look at garments we have produced for our partners.</p>
+                <div class="carousel-wrapper" data-carousel-wrapper>
+                    <button class="carousel-btn prev" type="button" aria-label="Previous slide" data-carousel-prev>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+                    </button>
+                    <div class="carousel-viewport">
+                        <div class="carousel-track" data-carousel-track>
+                            <figure class="carousel-item" data-carousel-slide>
+                                <img src="assets/WhatsApp%20Image%202026-02-08%20at%203.10.11%20PM.jpeg" alt="Teal quarter-zip sweater" loading="lazy">
+                                <figcaption class="carousel-caption">Quarter-Zip Sweater</figcaption>
+                            </figure>
+                            <figure class="carousel-item" data-carousel-slide>
+                                <img src="assets/WhatsApp%20Image%202026-02-08%20at%203.10.12%20PM.jpeg" alt="Grey v-neck sweater" loading="lazy">
+                                <figcaption class="carousel-caption">V-Neck Sweater</figcaption>
+                            </figure>
+                            <figure class="carousel-item" data-carousel-slide>
+                                <img src="assets/WhatsApp%20Image%202026-02-08%20at%203.10.11%20PM(1).jpeg" alt="Lime crew-neck sweater" loading="lazy">
+                                <figcaption class="carousel-caption">Crew-Neck Sweater</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <button class="carousel-btn next" type="button" aria-label="Next slide" data-carousel-next>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                    </button>
+                </div>
+                <div class="carousel-dots" data-carousel-dots></div>
+            </div>
+        </section>
+
+        <!-- Partnership -->
+        <section class="partnership" aria-label="Partnership brands">
+            <div class="container partnership-grid">
+                <div class="partnership-copy">
+                    <h2>Partner with the world's leading quality brands</h2>
                     <p>
-                        Working together to bring your ideas to life. Our team combines your detailed
-                        input with our skill, precision, and passion to deliver apparel and decoration
-                        that meet world standards—every time.
+                        We are driven by a commitment to quality, integrity, and timeless design—values
+                        that align seamlessly with the world's leading clothing brands.
                     </p>
-                </div>
-            </article>
-
-            <article class="why-feature alt">
-                <div class="why-feature-text">
-                    <h3>Standard</h3>
                     <p>
-                        We provide a wide range of outerwear, combining local craftsmanship with
-                        international standards. From local favorites to globally renowned brands, our
-                        outerwear selection meets every need and exceeds expectations.
+                        Partnering with industry leaders allows us to elevate every aspect of our
+                        offering, from craftsmanship and materials to innovation and sustainability.
                     </p>
+                    <p>
+                        By working alongside brands that set global standards, we aim to deliver products
+                        that not only meet but exceed consumer expectations, while reinforcing trust,
+                        authenticity, and long-term value.
+                    </p>
+                    <a class="partnership-cta" href="contact.html">Contact Us</a>
                 </div>
-                <img src="assets/trac-vu-9iSkVxdpXhE-unsplash.jpg" alt="Standard">
-            </article>
-        </div>
-    </section>
-
-    <section class="product-carousel" aria-label="Featured products carousel">
-        <div class="container">
-            <div class="carousel-hero-image">
-                <img src="assets/WhatsApp%20Image%202026-02-12%20at%209.23.51%20PM.jpeg" alt="Featured product">
-            </div>
-            <div class="carousel-wrapper" data-carousel-wrapper>
-                <button class="carousel-btn prev" type="button" aria-label="Previous products" data-carousel-prev>
-                    &#8249;
-                </button>
-                <div class="carousel-track" data-carousel-track>
-                    <article class="carousel-item">
-                        <img src="assets/WhatsApp%20Image%202026-02-08%20at%203.10.11%20PM.jpeg" alt="Featured product 1">
-                    </article>
-                    <article class="carousel-item">
-                        <img src="assets/WhatsApp%20Image%202026-02-08%20at%203.10.12%20PM.jpeg" alt="Featured product 2">
-                    </article>
-                    <article class="carousel-item">
-                        <img src="assets/WhatsApp%20Image%202026-02-08%20at%203.10.11%20PM%281%29.jpeg" alt="Featured product 3">
-                    </article>
+                <div class="partnership-logos" aria-label="Partner brands">
+                    <img src="assets/WhatsApp%20Image%202026-02-08%20at%202.11.35%20PM.jpeg" alt="Partner brand logos" loading="lazy">
                 </div>
-                <button class="carousel-btn next" type="button" aria-label="Next products" data-carousel-next>
-                    &#8250;
-                </button>
             </div>
-        </div>
-    </section>
-
-    <section class="partnership" aria-label="Partnership brands">
-        <div class="container partnership-grid">
-            <div class="partnership-copy">
-                <h2>Partner with the worlds leading quality brands</h2>
-                <p>
-                    We are driven by a commitment to quality, integrity, and timeless design—values
-                    that align seamlessly with the world’s leading clothing brands.
-                </p>
-                <p>
-                    Partnering with industry leaders allows us to elevate every aspect of our
-                    offering, from craftsmanship and materials to innovation and sustainability.
-                </p>
-                <p>
-                    By working alongside brands that set global standards, we aim to deliver products
-                    that not only meet but exceed consumer expectations, while reinforcing trust,
-                    authenticity, and long-term value.
-                </p>
-                <a class="partnership-cta" href="contact.html">Contact Us</a>
-            </div>
-            <div class="partnership-logos" aria-label="Partner brands">
-                <img src="assets/WhatsApp%20Image%202026-02-08%20at%202.11.35%20PM.jpeg" alt="Partner brand logos">
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -141,23 +170,23 @@
                     <ul>
                         <li><a href="index.html">Home</a></li>
                         <li><a href="products.html">Services</a></li>
-                        <li><a href="why-us.html">About</a></li>
+                        <li><a href="why-us.html">About Us</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h4>Contact Info</h4>
-                    <p>Email: info@premiumstyles.co.za</p>
-                    <p>Orders: orders@premiumstyles.co.za</p>
-                    <p>Phone: +27 83-356-7287</p>
+                    <p>Email: <a href="mailto:info@premiumstyles.co.za">info@premiumstyles.co.za</a></p>
+                    <p>Orders: <a href="mailto:orders@premiumstyles.co.za">orders@premiumstyles.co.za</a></p>
+                    <p>Phone: <a href="tel:+27833567287">+27 83 356 7287</a></p>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Premium Styles. All rights reserved.</p>
+                <p>&copy; 2026 Premium Styles. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>

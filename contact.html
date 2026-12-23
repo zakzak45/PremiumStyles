@@ -3,15 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us - MSA</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Contact Premium Styles for custom apparel orders, bulk purchases and decoration quotes.">
+    <title>Contact | Premium Styles</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
         <div class="container">
-            <div class="nav-brand"><a href="index.html">Premium Styles</a></div>
-            <ul class="nav-menu">
+            <div class="nav-brand"><a href="index.html">Premium <span>Styles</span></a></div>
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="products.html">Services</a></li>
                 <li><a href="why-us.html">About</a></li>
@@ -20,48 +28,50 @@
         </div>
     </nav>
 
-    <!-- Contact Header -->
-    <section class="contact-banner">
-        <div class="container">
-            <h1>Contact Us</h1>
-        </div>
-    </section>
+    <main>
+        <!-- Contact Header -->
+        <section class="contact-banner">
+            <div class="container">
+                <h1>Contact Us</h1>
+            </div>
+        </section>
 
-    <!-- Contact Content -->
-    <section class="contact-hero">
-        <div class="container contact-hero-grid">
-            <div class="contact-hero-content">
-                <h2>Let’s Make It Happen!</h2>
-                <p class="contact-lead">Have a question? Want to find out how we can help?</p>
-                <p class="contact-sublead">Fill out the form and we’ll get back to you within 24 hours or less, or email us on <a href="mailto:info@premiumstyles.co.za">info@premiumstyles.co.za</a>.</p>
+        <!-- Contact Content -->
+        <section class="contact-hero">
+            <div class="container contact-hero-grid">
+                <div class="contact-hero-content">
+                    <h2>Let's Make It Happen!</h2>
+                    <p class="contact-lead">Have a question? Want to find out how we can help?</p>
+                    <p class="contact-sublead">Fill out the form and we'll get back to you within 24 hours or less, or email us on <a href="mailto:info@premiumstyles.co.za">info@premiumstyles.co.za</a>.</p>
 
-                <div class="contact-quick">
-                    <div class="contact-quick-item">
-                        <span class="contact-icon">☎</span>
-                        <a href="tel:+27833567287">+27 83 356 7287</a>
+                    <div class="contact-quick">
+                        <div class="contact-quick-item">
+                            <span class="contact-icon" aria-hidden="true">☎</span>
+                            <a href="tel:+27833567287">+27 83 356 7287</a>
+                        </div>
+                        <div class="contact-quick-item">
+                            <span class="contact-icon" aria-hidden="true">✉</span>
+                            <a href="mailto:info@premiumstyles.co.za">info@premiumstyles.co.za</a>
+                        </div>
                     </div>
-                    <div class="contact-quick-item">
-                        <span class="contact-icon">✉</span>
-                        <a href="mailto:info@premiumstyles.co.za">info@premiumstyles.co.za</a>
-                    </div>
+
+                    <form class="contact-form contact-form-grid" id="contactForm" action="mailto:orders@premiumstyles.co.za" method="post" enctype="text/plain">
+                        <input type="text" name="first_name" placeholder="Name*" aria-label="Name" autocomplete="given-name" required>
+                        <input type="text" name="surname" placeholder="Surname*" aria-label="Surname" autocomplete="family-name" required>
+                        <input type="email" name="email" placeholder="Email Address*" aria-label="Email Address" autocomplete="email" required>
+                        <input type="tel" name="phone" placeholder="Phone number*" aria-label="Phone number" autocomplete="tel" required>
+                        <input type="text" name="company" placeholder="Company name*" aria-label="Company name" autocomplete="organization" required>
+                        <input type="url" name="website" placeholder="Company website*" aria-label="Company website" required>
+                        <textarea name="needs" placeholder="Tell Us About Your Needs..." aria-label="Tell us about your needs" rows="4" required></textarea>
+                        <button type="submit" class="cta-button contact-submit">Request a Quote</button>
+                    </form>
                 </div>
-
-                <form class="contact-form contact-form-grid" id="contactForm" action="mailto:orders@premiumstyles.co.za" method="post" enctype="text/plain">
-                    <input type="text" name="first_name" placeholder="Name*" required>
-                    <input type="text" name="surname" placeholder="Surname*" required>
-                    <input type="email" name="email" placeholder="Email Address*" required>
-                    <input type="tel" name="phone" placeholder="Phone number*" required>
-                    <input type="text" name="company" placeholder="Company name*" required>
-                    <input type="url" name="website" placeholder="Company website*" required>
-                    <textarea name="needs" placeholder="Tell Us About Your Needs..." rows="4" required></textarea>
-                    <button type="submit" class="cta-button contact-submit">Request a Quote</button>
-                </form>
+                <div class="contact-hero-image">
+                    <img src="assets/WhatsApp%20Image%202026-02-08%20at%203.10.12%20PM(1).jpeg" alt="Person wearing a hat" loading="lazy">
+                </div>
             </div>
-            <div class="contact-hero-image">
-                <img src="assets/WhatsApp Image 2026-02-08 at 3.10.12 PM(1).jpeg" alt="Person wearing a hat">
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -76,23 +86,23 @@
                     <ul>
                         <li><a href="index.html">Home</a></li>
                         <li><a href="products.html">Services</a></li>
-                        <li><a href="why-us.html">About</a></li>
+                        <li><a href="why-us.html">About Us</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h4>Contact Info</h4>
-                    <p>Email: info@premiumstyles.co.za</p>
-                    <p>Orders: orders@premiumstyles.co.za</p>
-                    <p>Phone: +27 83-356-7287</p>
+                    <p>Email: <a href="mailto:info@premiumstyles.co.za">info@premiumstyles.co.za</a></p>
+                    <p>Orders: <a href="mailto:orders@premiumstyles.co.za">orders@premiumstyles.co.za</a></p>
+                    <p>Phone: <a href="tel:+27833567287">+27 83 356 7287</a></p>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 MSA. All rights reserved.</p>
+                <p>&copy; 2026 Premium Styles. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
